@@ -1,0 +1,13 @@
+{
+  "name": "files",
+  "version": "1.0.0",
+  "description": "> A modern, responsive password generator web application built with pure HTML, CSS, and Vanilla JavaScript. No frameworks, no dependencies — just clean code.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
